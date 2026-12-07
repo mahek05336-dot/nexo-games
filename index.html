@@ -1,0 +1,87 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXO GAMES | Play Free Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXO<span>GAMES</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#games">Games</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <input type="text" id="search" placeholder="Search games...">
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">YOUR NEXT LEVEL STARTS HERE</p>
+            <h1>PLAY MORE.<br>LIVE THE GAME.</h1>
+            <p>Discover exciting free games. Play anytime, anywhere.</p>
+            <a href="#games" class="play-btn">EXPLORE GAMES</a>
+        </section>
+
+        <section id="categories">
+            <h2>GAME CATEGORIES</h2>
+            <div class="categories">
+                <button>All Games</button>
+                <button>Arcade</button>
+                <button>Puzzle</button>
+                <button>Action</button>
+                <button>Racing</button>
+            </div>
+        </section>
+
+        <section id="games">
+            <h2>POPULAR GAMES</h2>
+
+            <div class="game-grid">
+
+                <div class="game-card">
+                    <div class="game-image">🎮</div>
+                    <h3>Snake Game</h3>
+                    <p>Classic arcade fun</p>
+                    <button onclick="playGame('snake')">PLAY NOW</button>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-image">🧩</div>
+                    <h3>Memory Game</h3>
+                    <p>Test your memory</p>
+                    <button onclick="playGame('memory')">PLAY NOW</button>
+                </div>
+
+                
+<div class="game-card">
+    <div class="game-image">🏀</div>
+    <h3>3D Basketball</h3>
+    <p>Show your shooting skills</p>
+    <button onclick="playGame('basketball')">PLAY NOW</button>
+</div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>NEXO GAMES</h3>
+        <p>Play. Explore. Repeat.</p>
+        <p>© 2026 NEXO GAMES. All rights reserved.</p>
+    </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+    
+
+</body>
+</html>
